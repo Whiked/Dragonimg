@@ -1,7 +1,6 @@
 # Dragonimg
 
-> 面向 [nonebot_plugin_longtu](https://github.com/Perseus037/nonebot_plugin_longtu) 的开源龙图素材仓库。  
-> 2024 龙年，龙图我都准备好了 🐉
+> 面向 [nonebot_plugin_longtu](https://github.com/Perseus037/nonebot_plugin_longtu) 的开源龙图素材仓库
 
 ## 仓库说明
 - 全新龙库
